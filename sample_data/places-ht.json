@@ -1,0 +1,3606 @@
+{
+ "links": {},
+ "payload": [
+  {
+   "type": "stationV2",
+   "name": "Stations",
+   "nearbyMeMarkerIconName": "info",
+   "locations": [
+    {
+     "distance": 9.001800284370514,
+     "name": "'s-Hertogenbosch",
+     "stationCode": "HT",
+     "lat": 51.69048,
+     "lng": 5.29362,
+     "open": "Unknown",
+     "extra": {},
+     "sites": [
+      {
+       "qualifier": "Station information",
+       "url": "https://www.ns.nl/stationsinformatie/ht/'s-hertogenbosch"
+      }
+     ],
+     "nearbyMeLocationId": {
+      "value": "HT",
+      "type": "stationV2"
+     },
+     "nextOpeningTime": "Openingstijden onbekend"
+    }
+   ],
+   "open": "Unknown",
+   "stationBound": false,
+   "nextOpeningTime": ""
+  },
+  {
+   "type": "stationfacility",
+   "name": "Bagagekluizen",
+   "stationFacilityType": "SERVICE",
+   "nearbyMeMarkerIconName": "lockers",
+   "categories": [
+    "Services",
+    "station-service"
+   ],
+   "locations": [
+    {
+     "distance": 29.284632880231378,
+     "name": "Bagagekluizen station 's-Hertogenbosch",
+     "stationCode": "HT",
+     "lat": 51.690469,
+     "lng": 5.29401,
+     "open": "Yes",
+     "infoUrl": "https://www.ns.nl/reisinformatie/bagage/bagage-op-station.html",
+     "description": "Station 's-Hertogenbosch",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "06:00",
+       "endTime": "24:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "06:00",
+       "endTime": "24:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "06:00",
+       "endTime": "24:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "06:00",
+       "endTime": "24:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "06:00",
+       "endTime": "24:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "06:00",
+       "endTime": "24:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "06:00",
+       "endTime": "24:00",
+       "closesNextDay": false
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Bagagekluizen-1",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Open - tot 24:00 uur",
+     "street": "Perron 1 ",
+     "houseNumber": "",
+     "postalCode": "",
+     "city": "'s hertogenbosch"
+    }
+   ],
+   "primaryColor": "ffcc33",
+   "open": "Yes",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "06:00",
+     "endTime": "00:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "06:00",
+     "endTime": "00:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "06:00",
+     "endTime": "00:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "06:00",
+     "endTime": "00:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "06:00",
+     "endTime": "00:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "06:00",
+     "endTime": "00:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 7,
+     "startTime": "06:00",
+     "endTime": "00:00",
+     "closesNextDay": false
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Bagagekluizen_Header_20240325-101424.jpg"
+   },
+   "nextOpeningTime": "Open - tot 00:00 uur"
+  },
+  {
+   "type": "stationfacility",
+   "name": "Lift",
+   "stationFacilityType": "ASSISTANCE",
+   "nearbyMeMarkerIconName": "elevator",
+   "categories": [
+    "Services",
+    "station-service",
+    "stationfacility",
+    "station-assistance"
+   ],
+   "locations": [
+    {
+     "distance": 42.46327858737116,
+     "name": "Lift Spoor 1",
+     "stationCode": "HT",
+     "lat": 51.6905671434739,
+     "lng": 5.2941546293815716,
+     "open": "Yes",
+     "description": "Lift Spoor 1",
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "NL:CHB:LiftEquipment:8400319_003",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Beschikbaar"
+    },
+    {
+     "distance": 46.908235461367475,
+     "name": "Lift Spoor 6/7",
+     "stationCode": "HT",
+     "lat": 51.69080718175511,
+     "lng": 5.29342147414322,
+     "open": "Yes",
+     "description": "Lift Spoor 6/7",
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "NL:CHB:LiftEquipment:8400319_005",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Beschikbaar"
+    },
+    {
+     "distance": 75.10659067272057,
+     "name": "Lift Westzijde/rechtbankzijde",
+     "stationCode": "HT",
+     "lat": 51.69070470440517,
+     "lng": 5.292627155750978,
+     "open": "Yes",
+     "description": "Lift Westzijde/rechtbankzijde",
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "NL:CHB:LiftEquipment:8400319_006",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Beschikbaar"
+    },
+    {
+     "distance": 83.06176687579638,
+     "name": "Lift Voorplein/centrumzijde",
+     "stationCode": "HT",
+     "lat": 51.69035750535875,
+     "lng": 5.2948036316711535,
+     "open": "Yes",
+     "description": "Lift Voorplein/centrumzijde",
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "NL:CHB:LiftEquipment:8400319_001",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Beschikbaar"
+    },
+    {
+     "distance": 27.89595286465533,
+     "name": "Lift Spoor 3/4",
+     "stationCode": "HT",
+     "lat": 51.6906327648827,
+     "lng": 5.293754294193849,
+     "open": "No",
+     "description": "Lift Spoor 3/4",
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "NL:CHB:LiftEquipment:8400319_004",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Buiten werking"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Lift_logo_20170615-151930.png"
+   },
+   "primaryColor": "000000",
+   "open": "Yes",
+   "stationBound": true,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Lift_Header_20180802-111438.JPG"
+   },
+   "nextOpeningTime": ""
+  },
+  {
+   "type": "stationfacility",
+   "name": "P+R betaald",
+   "stationFacilityType": "SERVICE",
+   "nearbyMeMarkerIconName": "info",
+   "categories": [
+    "Services",
+    "station-service"
+   ],
+   "locations": [
+    {
+     "distance": 77.41193986164815,
+     "name": "Parkeer+Reis betaald Magistratenlaan, 's-Hertogenbosch",
+     "stationCode": "HT",
+     "lat": 51.69074,
+     "lng": 5.29262,
+     "open": "Yes",
+     "description": "Magistratenlaan, 's-Hertogenbosch (kentekenparkeren)",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      }
+     ],
+     "extra": {
+      "hourlyRateRegular": "450",
+      "numberOfFreePublicParkingSpaces": "62",
+      "type": "PARK_RIDE_PAID",
+      "dailyRateTrainPassenger": "700",
+      "dailyRateRegular": "2350"
+     },
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "P+R betaald-28",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Geopend: gehele dag (24 uur)",
+     "street": "Magistratenlaan ",
+     "houseNumber": "",
+     "postalCode": "5223 MA",
+     "city": "Hertogenbosch 's"
+    },
+    {
+     "distance": 549.8421944929904,
+     "name": "Parkeer+Reis betaald Station, 's-Hertogenbosch",
+     "stationCode": "HT",
+     "lat": 51.68559,
+     "lng": 5.29175,
+     "open": "Yes",
+     "description": "Maijweg, 's-Hertogenbosch",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      }
+     ],
+     "extra": {
+      "hourlyRateRegular": "465",
+      "numberOfFreePublicParkingSpaces": "352",
+      "type": "PARK_RIDE_PAID",
+      "dailyRateTrainPassenger": "700",
+      "dailyRateRegular": "2600"
+     },
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "P+R betaald-29",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Geopend: gehele dag (24 uur)",
+     "street": "Maijweg",
+     "houseNumber": "",
+     "postalCode": "5211 AA",
+     "city": "Hertogenbosch 's"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-ParkeerReisbetaald_logo_20170915-084138.png"
+   },
+   "primaryColor": "000000",
+   "open": "Yes",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "00:00",
+     "endTime": "00:00",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "00:00",
+     "endTime": "00:00",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "00:00",
+     "endTime": "00:00",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "00:00",
+     "endTime": "00:00",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "00:00",
+     "endTime": "00:00",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "00:00",
+     "endTime": "00:00",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 7,
+     "startTime": "00:00",
+     "endTime": "00:00",
+     "closesNextDay": true
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-PRbetaald_Header_20240318-183833.jpg"
+   },
+   "nextOpeningTime": "Alle 2 locaties zijn open"
+  },
+  {
+   "type": "stationfacility",
+   "name": "Geleidelijnen",
+   "stationFacilityType": "ASSISTANCE",
+   "nearbyMeMarkerIconName": "info",
+   "categories": [
+    "Services",
+    "station-service",
+    "stationfacility",
+    "station-service",
+    "station-assistance"
+   ],
+   "locations": [
+    {
+     "name": "Geleidelijnen station 's-Hertogenbosch",
+     "stationCode": "HT",
+     "location": {},
+     "open": "Unknown",
+     "infoUrl": "http://www.ns.nl/geleidelijnen/",
+     "description": "'s-Hertogenbosch",
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Geleidelijnen-187",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Openingstijden onbekend",
+     "sapId": "//"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Geleidelijnen_logo_20230420-131716.png"
+   },
+   "primaryColor": "000000",
+   "open": "Unknown",
+   "stationBound": true,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Geleidelijnen_Header_20180410-151744.JPG"
+   },
+   "nextOpeningTime": ""
+  },
+  {
+   "type": "stationfacility",
+   "name": "Wachtruimte",
+   "stationFacilityType": "SERVICE",
+   "nearbyMeMarkerIconName": "waiting-room",
+   "categories": [
+    "Services",
+    "station-service",
+    "stationfacility",
+    "station-service"
+   ],
+   "locations": [
+    {
+     "name": "Wachtruimte station 's-Hertogenbosch",
+     "stationCode": "HT",
+     "location": {},
+     "open": "Unknown",
+     "description": "'s-Hertogenbosch",
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Wachtruimte-170",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Openingstijden onbekend",
+     "sapId": "//"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Wachtruimte_logo_20180813-153115.JPG"
+   },
+   "primaryColor": "000000",
+   "open": "Unknown",
+   "stationBound": true,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Wachtruimte_Header_20240325-102239.jpg"
+   },
+   "nextOpeningTime": ""
+  },
+  {
+   "type": "stationfacility",
+   "name": "Bemenste fietsenstalling",
+   "stationFacilityType": "SERVICE",
+   "nearbyMeMarkerIconName": "bike",
+   "categories": [
+    "Services",
+    "station-service"
+   ],
+   "locations": [
+    {
+     "distance": 135.47476467850825,
+     "name": "Bemenste fietsenstalling 's-Hertogenbosch",
+     "stationCode": "HT",
+     "lat": 51.69049,
+     "lng": 5.29556,
+     "open": "Yes",
+     "infoUrl": "http://www.ns.nl/deur-tot-deur/ns-fietsenstalling/bewaakte-fietsenstalling-met-service.html",
+     "description": "Station 's-Hertogenbosch",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "05:10",
+       "endTime": "01:20",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "05:10",
+       "endTime": "01:20",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "05:10",
+       "endTime": "01:20",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "05:10",
+       "endTime": "01:20",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "05:10",
+       "endTime": "01:55",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "05:45",
+       "endTime": "01:55",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "06:45",
+       "endTime": "01:20",
+       "closesNextDay": true
+      }
+     ],
+     "extra": {
+      "jafInStalling": "0",
+      "regime": "1e 10 dagen gratis",
+      "locationCode": "ht001"
+     },
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Bemenste fietsenstalling-ht001",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Open - tot 01:20 uur",
+     "street": "Stationsplein ",
+     "houseNumber": "77",
+     "postalCode": "5211 BJ",
+     "city": "S-Hertogenbosch"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Bemenstefietsenstalling_logo_20170915-084720.png"
+   },
+   "primaryColor": "000000",
+   "open": "Yes",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "05:10",
+     "endTime": "01:20",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "05:10",
+     "endTime": "01:20",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "05:10",
+     "endTime": "01:20",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "05:10",
+     "endTime": "01:20",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "05:10",
+     "endTime": "01:55",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "05:45",
+     "endTime": "01:55",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 7,
+     "startTime": "06:45",
+     "endTime": "01:20",
+     "closesNextDay": true
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Bemenstefietsenstalling_Header_20240325-101616.jpg"
+   },
+   "nextOpeningTime": "Open - tot 01:20 uur"
+  },
+  {
+   "type": "stationfacility",
+   "name": "Fiets & Service",
+   "stationFacilityType": "SERVICE",
+   "nearbyMeMarkerIconName": "bike",
+   "categories": [
+    "Services",
+    "station-service",
+    "Services",
+    "stationfacility",
+    "servicerich",
+    "station-service"
+   ],
+   "locations": [
+    {
+     "distance": 135.47476467850825,
+     "name": "Fiets & Service Den Bosch",
+     "stationCode": "HT",
+     "lat": 51.69049,
+     "lng": 5.29556,
+     "open": "Yes",
+     "infoUrl": "https://www.ns.nl/fietsenstallingen/fiets-en-service.html",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "07:00",
+       "endTime": "19:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "07:00",
+       "endTime": "19:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "07:00",
+       "endTime": "19:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "07:00",
+       "endTime": "19:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "07:00",
+       "endTime": "19:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "10:00",
+       "endTime": "18:00",
+       "closesNextDay": false
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Fiets & Service-26",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Open - tot 19:00 uur",
+     "sapId": "//"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-FietsService_logo_20170915-093231.jpg"
+   },
+   "primaryColor": "000000",
+   "open": "Yes",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "07:00",
+     "endTime": "19:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "07:00",
+     "endTime": "19:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "07:00",
+     "endTime": "19:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "07:00",
+     "endTime": "19:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "07:00",
+     "endTime": "19:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "10:00",
+     "endTime": "18:00",
+     "closesNextDay": false
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-FietsService_Header_20240325-101721.jpg"
+   },
+   "nextOpeningTime": "Open - tot 19:00 uur"
+  },
+  {
+   "type": "stationfacility",
+   "name": "Fietsreparatiepunt",
+   "stationFacilityType": "SERVICE",
+   "nearbyMeMarkerIconName": "bike",
+   "categories": [
+    "Services",
+    "station-service"
+   ],
+   "locations": [
+    {
+     "distance": 135.47476467850825,
+     "name": "Fietsreparatiepunt s-Hertogenbosch ",
+     "stationCode": "HT",
+     "lat": 51.69049,
+     "lng": 5.29556,
+     "open": "Unknown",
+     "description": "Station 's-Hertogenbosch",
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Fietsreparatiepunt-14",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Openingstijden onbekend",
+     "sapId": "//"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Fietsreparatiepunt_logo_20170915-093333.png"
+   },
+   "primaryColor": "000000",
+   "open": "Unknown",
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Fietsreparatiepunt_Header_20171009-085515.jpg"
+   },
+   "nextOpeningTime": ""
+  },
+  {
+   "type": "stationfacility",
+   "name": "Onbemenst fietsparkeren",
+   "stationFacilityType": "SERVICE",
+   "nearbyMeMarkerIconName": "bike",
+   "categories": [
+    "Services",
+    "station-service"
+   ],
+   "locations": [
+    {
+     "distance": 152.66864304166324,
+     "name": "Onbewaakt fietsparkeren Station 's-Hertogenbosch",
+     "stationCode": "HT",
+     "lat": 51.6912,
+     "lng": 5.2954,
+     "open": "Unknown",
+     "infoUrl": "http://www.ns.nl/deur-tot-deur/ns-fietsenstalling/onbewaakte-fietsplaatsen.html",
+     "description": "Station 's-Hertogenbosch",
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Onbemenst fietsparkeren-179",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Openingstijden onbekend",
+     "street": "",
+     "houseNumber": "",
+     "postalCode": "",
+     "city": ""
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Onbewaaktfietsparkeren_logo_20170926-134846.png"
+   },
+   "primaryColor": "000000",
+   "open": "Unknown",
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Onbemenstfietsparkeren_Header_20240327-154250.jpg"
+   },
+   "nextOpeningTime": ""
+  },
+  {
+   "type": "station-retail",
+   "name": "AH to go",
+   "stationFacilityType": "FOOD_AND_DRINK",
+   "nearbyMeMarkerIconName": "food-drinks",
+   "categories": [
+    "Eten & Drinken",
+    "station-foodAndDrink"
+   ],
+   "locations": [
+    {
+     "name": "HT - AH to go - Bij roltrap centrumzijde",
+     "stationCode": "HT",
+     "location": {},
+     "open": "Yes",
+     "description": "Bij roltrap centrumzijde",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "06:00",
+       "endTime": "24:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "06:00",
+       "endTime": "24:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "06:00",
+       "endTime": "24:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "06:00",
+       "endTime": "24:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "06:00",
+       "endTime": "24:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "07:30",
+       "endTime": "24:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "07:30",
+       "endTime": "24:00",
+       "closesNextDay": false
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "AH to go-11",
+      "type": "station-retail"
+     },
+     "nextOpeningTime": "Open - tot 24:00 uur",
+     "street": "Stationsplein ",
+     "houseNumber": "143",
+     "postalCode": "5211BP",
+     "city": "S-Hertogenbosch"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-AHtogo_logo_20211019-133313.jpg"
+   },
+   "primaryColor": "00A3E0",
+   "open": "Yes",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "06:00",
+     "endTime": "00:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "06:00",
+     "endTime": "00:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "06:00",
+     "endTime": "00:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "06:00",
+     "endTime": "00:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "06:00",
+     "endTime": "00:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "07:30",
+     "endTime": "00:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 7,
+     "startTime": "07:30",
+     "endTime": "00:00",
+     "closesNextDay": false
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-AH-to-go_Header_20141126-161124.jpg"
+   },
+   "nextOpeningTime": "Open - tot 00:00 uur"
+  },
+  {
+   "type": "station-retail",
+   "name": "Bruna",
+   "stationFacilityType": "SHOP",
+   "nearbyMeMarkerIconName": "shop",
+   "categories": [
+    "Winkelen",
+    "station-shop"
+   ],
+   "locations": [
+    {
+     "name": "Bruna - Den Bosch",
+     "stationCode": "HT",
+     "location": {},
+     "open": "Yes",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "07:00",
+       "endTime": "20:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "07:00",
+       "endTime": "20:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "07:00",
+       "endTime": "20:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "07:00",
+       "endTime": "20:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "07:00",
+       "endTime": "20:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "08:30",
+       "endTime": "18:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "11:00",
+       "endTime": "17:00",
+       "closesNextDay": false
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Bruna-8",
+      "type": "station-retail"
+     },
+     "nextOpeningTime": "Open - tot 20:00 uur",
+     "sapId": "6000/HT0000/88"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-AKO_logo_20141201-090820.jpg"
+   },
+   "primaryColor": "ee3124",
+   "open": "Yes",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "07:00",
+     "endTime": "20:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "07:00",
+     "endTime": "20:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "07:00",
+     "endTime": "20:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "07:00",
+     "endTime": "20:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "07:00",
+     "endTime": "20:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "08:30",
+     "endTime": "18:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 7,
+     "startTime": "11:00",
+     "endTime": "17:00",
+     "closesNextDay": false
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-AKO_Header_20141201-090839.JPG"
+   },
+   "nextOpeningTime": "Open - tot 20:00 uur"
+  },
+  {
+   "type": "station-retail",
+   "name": "Burger King",
+   "stationFacilityType": "FOOD_AND_DRINK",
+   "nearbyMeMarkerIconName": "food-drinks",
+   "categories": [
+    "Eten & Drinken",
+    "station-foodAndDrink"
+   ],
+   "locations": [
+    {
+     "name": "Burger King - Den Bosch",
+     "stationCode": "HT",
+     "location": {},
+     "open": "No",
+     "description": "station Den Bosch",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "10:00",
+       "endTime": "22:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "10:00",
+       "endTime": "22:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "10:00",
+       "endTime": "22:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "10:00",
+       "endTime": "22:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "10:00",
+       "endTime": "23:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "10:30",
+       "endTime": "23:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "10:30",
+       "endTime": "22:00",
+       "closesNextDay": false
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Burger King-3",
+      "type": "station-retail"
+     },
+     "nextOpeningTime": "Gesloten - opent 10:00 uur",
+     "sapId": "6000/HT0000/74"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-BurgerKing_logo_20260615-131542.png"
+   },
+   "primaryColor": "e2231a",
+   "open": "No",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "10:00",
+     "endTime": "22:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "10:00",
+     "endTime": "22:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "10:00",
+     "endTime": "22:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "10:00",
+     "endTime": "22:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "10:00",
+     "endTime": "23:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "10:30",
+     "endTime": "23:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 7,
+     "startTime": "10:30",
+     "endTime": "22:00",
+     "closesNextDay": false
+    }
+   ],
+   "stationBound": false,
+   "nextOpeningTime": "Gesloten - opent 10:00 uur"
+  },
+  {
+   "type": "station-retail",
+   "name": "Etos",
+   "stationFacilityType": "SHOP",
+   "nearbyMeMarkerIconName": "shop",
+   "categories": [
+    "Winkelen",
+    "station-shop"
+   ],
+   "locations": [
+    {
+     "name": "Etos Hertogenbosch 's",
+     "stationCode": "HT",
+     "location": {},
+     "open": "Yes",
+     "description": "Etos Hertogenbosch 's",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "07:00",
+       "endTime": "19:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "07:00",
+       "endTime": "19:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "07:00",
+       "endTime": "19:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "07:00",
+       "endTime": "19:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "07:00",
+       "endTime": "19:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "09:30",
+       "endTime": "18:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "12:00",
+       "endTime": "17:00",
+       "closesNextDay": false
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Etos-11",
+      "type": "station-retail"
+     },
+     "nextOpeningTime": "Open - tot 19:30 uur",
+     "sapId": "6000/HT0000/48"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-Etos_logo_20150914-141334.jpg"
+   },
+   "primaryColor": "6710977",
+   "open": "Yes",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "07:00",
+     "endTime": "19:30",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "07:00",
+     "endTime": "19:30",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "07:00",
+     "endTime": "19:30",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "07:00",
+     "endTime": "19:30",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "07:00",
+     "endTime": "19:30",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "09:30",
+     "endTime": "18:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 7,
+     "startTime": "12:00",
+     "endTime": "17:00",
+     "closesNextDay": false
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-Etos_Header_20150106-125116.jpg"
+   },
+   "nextOpeningTime": "Open - tot 19:30 uur"
+  },
+  {
+   "type": "stationfacility",
+   "name": "GWK Travelex",
+   "stationFacilityType": "SERVICE",
+   "nearbyMeMarkerIconName": "money",
+   "categories": [
+    "Services",
+    "station-service"
+   ],
+   "locations": [
+    {
+     "name": "GWK Travelex - Den Bosch",
+     "stationCode": "HT",
+     "location": {},
+     "open": "Yes",
+     "description": "Stationshal",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "09:00",
+       "endTime": "16:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "09:00",
+       "endTime": "16:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "09:00",
+       "endTime": "16:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "09:00",
+       "endTime": "16:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "09:00",
+       "endTime": "16:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "10:00",
+       "endTime": "17:00",
+       "closesNextDay": false
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "GWK Travelex-18",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Open - tot 16:00 uur",
+     "street": "Stationsplein",
+     "houseNumber": "133",
+     "postalCode": "5211 BP",
+     "city": "'s-Hertogenbosch"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-GWKTravelex_logo_20220817-111217.png"
+   },
+   "primaryColor": "330099",
+   "open": "Yes",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "09:00",
+     "endTime": "16:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "09:00",
+     "endTime": "16:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "09:00",
+     "endTime": "16:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "09:00",
+     "endTime": "16:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "09:00",
+     "endTime": "16:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "10:00",
+     "endTime": "17:00",
+     "closesNextDay": false
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-GWKKantoren_Header_20141208-214716.jpg"
+   },
+   "nextOpeningTime": "Open - tot 16:00 uur"
+  },
+  {
+   "type": "station-retail",
+   "name": "HEMA",
+   "stationFacilityType": "SHOP",
+   "nearbyMeMarkerIconName": "shop",
+   "categories": [
+    "Winkelen",
+    "station-shop"
+   ],
+   "locations": [
+    {
+     "name": "HT - HEMA - Stationshal centrumzijde",
+     "stationCode": "HT",
+     "location": {},
+     "open": "Yes",
+     "description": "Stationshal centrumzijde",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "08:00",
+       "endTime": "20:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "08:00",
+       "endTime": "20:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "08:00",
+       "endTime": "20:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "08:00",
+       "endTime": "20:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "08:00",
+       "endTime": "20:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "09:00",
+       "endTime": "17:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "10:00",
+       "endTime": "17:00",
+       "closesNextDay": false
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "HEMA-7",
+      "type": "station-retail"
+     },
+     "nextOpeningTime": "Open - tot 20:00 uur",
+     "street": "Stationsplein 163",
+     "houseNumber": "",
+     "postalCode": "5211BP",
+     "city": "S-Hertogenbosch"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-HEMA_logo_20141126-171747.jpg"
+   },
+   "primaryColor": "e2231a",
+   "open": "Yes",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "08:00",
+     "endTime": "20:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "08:00",
+     "endTime": "20:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "08:00",
+     "endTime": "20:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "08:00",
+     "endTime": "20:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "08:00",
+     "endTime": "20:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 7,
+     "startTime": "10:00",
+     "endTime": "17:00",
+     "closesNextDay": false
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-HEMA_Header_20141126-171803.jpg"
+   },
+   "nextOpeningTime": "Open - tot 20:00 uur"
+  },
+  {
+   "type": "station-retail",
+   "name": "Julia's",
+   "stationFacilityType": "FOOD_AND_DRINK",
+   "nearbyMeMarkerIconName": "food-drinks",
+   "categories": [
+    "Eten & Drinken",
+    "station-foodAndDrink"
+   ],
+   "locations": [
+    {
+     "distance": 32.98495861386216,
+     "name": "HT - Julia's - Stationsuitgang",
+     "stationCode": "HT",
+     "lat": 51.690647,
+     "lng": 5.293865,
+     "open": "Yes",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "06:30",
+       "endTime": "21:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "06:30",
+       "endTime": "21:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "06:30",
+       "endTime": "21:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "06:30",
+       "endTime": "21:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "06:30",
+       "endTime": "21:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "09:00",
+       "endTime": "21:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "09:00",
+       "endTime": "21:30",
+       "closesNextDay": false
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Julia's-14",
+      "type": "station-retail"
+     },
+     "nextOpeningTime": "Open - tot 21:00 uur",
+     "street": "Stationsplein",
+     "houseNumber": "37",
+     "postalCode": "5211 AP",
+     "city": "'s-Hertogenbosch"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-Julias_logo_20151020-162704.jpg"
+   },
+   "primaryColor": "98c21d",
+   "open": "Yes",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "06:30",
+     "endTime": "21:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "06:30",
+     "endTime": "21:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "06:30",
+     "endTime": "21:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "06:30",
+     "endTime": "21:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "06:30",
+     "endTime": "21:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "09:00",
+     "endTime": "21:30",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 7,
+     "startTime": "09:00",
+     "endTime": "21:30",
+     "closesNextDay": false
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-Julias_Header_20141203-153927.jpg"
+   },
+   "nextOpeningTime": "Open - tot 21:00 uur"
+  },
+  {
+   "type": "station-retail",
+   "name": "Kiosk",
+   "stationFacilityType": "FOOD_AND_DRINK",
+   "nearbyMeMarkerIconName": "food-drinks",
+   "categories": [
+    "Eten & Drinken",
+    "station-foodAndDrink"
+   ],
+   "locations": [
+    {
+     "name": "HT - Kiosk - Spoor 3/4 noord",
+     "stationCode": "HT",
+     "location": {},
+     "open": "Yes",
+     "description": "Spoor 3/4 noord",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "06:00",
+       "endTime": "22:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "06:00",
+       "endTime": "22:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "06:00",
+       "endTime": "22:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "07:00",
+       "endTime": "23:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "07:00",
+       "endTime": "23:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "07:00",
+       "endTime": "23:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "07:00",
+       "endTime": "23:00",
+       "closesNextDay": false
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Kiosk-15",
+      "type": "station-retail"
+     },
+     "nextOpeningTime": "Open - tot 22:30 uur",
+     "street": "Stationsplein 163",
+     "houseNumber": "",
+     "postalCode": "5211AP",
+     "city": "S-Hertogenbosch"
+    },
+    {
+     "name": "HT - Kiosk - Spoor 3/4 zuid",
+     "stationCode": "HT",
+     "location": {},
+     "open": "Yes",
+     "description": "Spoor 3/4 zuid",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "07:00",
+       "endTime": "23:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "07:00",
+       "endTime": "23:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "07:00",
+       "endTime": "23:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "07:00",
+       "endTime": "23:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "07:00",
+       "endTime": "23:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "07:00",
+       "endTime": "23:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "07:30",
+       "endTime": "23:00",
+       "closesNextDay": false
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Kiosk-16",
+      "type": "station-retail"
+     },
+     "nextOpeningTime": "Open - tot 23:00 uur",
+     "street": "Stationsplein 163",
+     "houseNumber": "",
+     "postalCode": "5211AP",
+     "city": "S-Hertogenbosch"
+    },
+    {
+     "name": "HT - Kiosk - Spoor 6/7",
+     "stationCode": "HT",
+     "location": {},
+     "open": "Yes",
+     "description": "Spoor 6/7",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "07:00",
+       "endTime": "22:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "07:00",
+       "endTime": "22:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "07:00",
+       "endTime": "22:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "07:00",
+       "endTime": "22:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "07:00",
+       "endTime": "22:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "10:00",
+       "endTime": "17:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "10:00",
+       "endTime": "17:30",
+       "closesNextDay": false
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Kiosk-17",
+      "type": "station-retail"
+     },
+     "nextOpeningTime": "Open - tot 22:30 uur",
+     "street": "Stationsplein 163",
+     "houseNumber": "",
+     "postalCode": "5211AP",
+     "city": "S-Hertogenbosch"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-Kiosk_logo_20230118-161006.jpg"
+   },
+   "primaryColor": "FF8200",
+   "open": "Yes",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "06:00",
+     "endTime": "23:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "06:00",
+     "endTime": "23:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "06:00",
+     "endTime": "23:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "07:00",
+     "endTime": "23:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "07:00",
+     "endTime": "23:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "07:00",
+     "endTime": "23:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 7,
+     "startTime": "07:00",
+     "endTime": "23:00",
+     "closesNextDay": false
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-Kiosk_Header_20141125-192838.jpg"
+   },
+   "nextOpeningTime": "Alle 3 locaties zijn open"
+  },
+  {
+   "type": "stationfacility",
+   "name": "Pasfotostudio",
+   "stationFacilityType": "SERVICE",
+   "nearbyMeMarkerIconName": "photobooth",
+   "categories": [
+    "Services",
+    "station-service"
+   ],
+   "locations": [
+    {
+     "distance": 24.75236291554055,
+     "name": "Pasfotostudio - Stationshal",
+     "stationCode": "HT",
+     "lat": 51.690501,
+     "lng": 5.29392,
+     "open": "Yes",
+     "description": "Stationshal",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "00:00",
+       "endTime": "24:00",
+       "closesNextDay": true
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Pasfotostudio-13",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Geopend: gehele dag (24 uur)",
+     "sapId": "6000/HT0000/18"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Pasfotostudio_logo_20220615-140432.png"
+   },
+   "primaryColor": "0404B4",
+   "open": "Yes",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "00:00",
+     "endTime": "00:00",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "00:00",
+     "endTime": "00:00",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "00:00",
+     "endTime": "00:00",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "00:00",
+     "endTime": "00:00",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "00:00",
+     "endTime": "00:00",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "00:00",
+     "endTime": "00:00",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 7,
+     "startTime": "00:00",
+     "endTime": "00:00",
+     "closesNextDay": true
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Pasfotostudio_Header_20180430-154444.jpg"
+   },
+   "nextOpeningTime": "Geopend: gehele dag (24 uur)"
+  },
+  {
+   "type": "stationfacility",
+   "name": "SANIFAIR Toilet",
+   "stationFacilityType": "SERVICE",
+   "nearbyMeMarkerIconName": "toilet",
+   "categories": [
+    "Services",
+    "station-service"
+   ],
+   "locations": [
+    {
+     "name": "HT - SANIFAIR Toilet - Stationshal",
+     "stationCode": "HT",
+     "location": {},
+     "open": "Yes",
+     "description": "Stationshal",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "07:00",
+       "endTime": "21:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "07:00",
+       "endTime": "21:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "07:00",
+       "endTime": "21:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "07:00",
+       "endTime": "21:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "07:00",
+       "endTime": "21:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "07:00",
+       "endTime": "21:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "07:00",
+       "endTime": "21:00",
+       "closesNextDay": false
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "SANIFAIR Toilet-8",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Open - tot 21:00 uur",
+     "sapId": "3000/HT0000/"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-BemenstetoilettenSanifair_logo_20160602-141045.png"
+   },
+   "primaryColor": "000000",
+   "open": "Yes",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "07:00",
+     "endTime": "21:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "07:00",
+     "endTime": "21:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "07:00",
+     "endTime": "21:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "07:00",
+     "endTime": "21:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "07:00",
+     "endTime": "21:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "07:00",
+     "endTime": "21:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 7,
+     "startTime": "07:00",
+     "endTime": "21:00",
+     "closesNextDay": false
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-SANIFAIRToilet_Header_20240325-102013.jpg"
+   },
+   "nextOpeningTime": "Open - tot 21:00 uur"
+  },
+  {
+   "type": "station-retail",
+   "name": "Smullers",
+   "stationFacilityType": "FOOD_AND_DRINK",
+   "nearbyMeMarkerIconName": "food-drinks",
+   "categories": [
+    "Eten & Drinken",
+    "station-foodAndDrink"
+   ],
+   "locations": [
+    {
+     "distance": 94.02195071139883,
+     "name": "Smullers - Den Bosch",
+     "stationCode": "HT",
+     "lat": 51.690401,
+     "lng": 5.292236,
+     "open": "No",
+     "description": "Stationshal",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "11:00",
+       "endTime": "23:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "11:00",
+       "endTime": "23:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "11:00",
+       "endTime": "23:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "11:00",
+       "endTime": "24:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "11:00",
+       "endTime": "24:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "11:30",
+       "endTime": "24:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "11:30",
+       "endTime": "23:00",
+       "closesNextDay": false
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Smullers-0",
+      "type": "station-retail"
+     },
+     "nextOpeningTime": "Gesloten - opent 11:00 uur",
+     "street": "Stationsplein 163",
+     "houseNumber": "",
+     "postalCode": "5211BP",
+     "city": "S-Hertogenbosch"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-Smullers_logo_20141128-094651.jpg"
+   },
+   "primaryColor": "d98d1b",
+   "open": "No",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "11:00",
+     "endTime": "23:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "11:00",
+     "endTime": "23:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "11:00",
+     "endTime": "23:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "11:00",
+     "endTime": "00:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "11:00",
+     "endTime": "00:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "11:30",
+     "endTime": "00:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 7,
+     "startTime": "11:30",
+     "endTime": "23:00",
+     "closesNextDay": false
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-Smullers_Header_20141215-094445.png"
+   },
+   "nextOpeningTime": "Gesloten - opent 11:00 uur"
+  },
+  {
+   "type": "station-retail",
+   "name": "Starbucks",
+   "stationFacilityType": "FOOD_AND_DRINK",
+   "nearbyMeMarkerIconName": "food-drinks",
+   "categories": [
+    "Eten & Drinken",
+    "station-foodAndDrink"
+   ],
+   "locations": [
+    {
+     "distance": 69.14901460976124,
+     "name": "Starbucks - Den Bosch",
+     "stationCode": "HT",
+     "lat": 51.69053,
+     "lng": 5.294581,
+     "open": "Yes",
+     "description": "Stationshal",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "06:30",
+       "endTime": "19:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "06:30",
+       "endTime": "19:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "06:30",
+       "endTime": "19:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "06:30",
+       "endTime": "20:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "06:30",
+       "endTime": "20:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "08:00",
+       "endTime": "20:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "09:00",
+       "endTime": "20:00",
+       "closesNextDay": false
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Starbucks-7",
+      "type": "station-retail"
+     },
+     "nextOpeningTime": "Open - tot 19:00 uur",
+     "street": "Stationsplein 151",
+     "houseNumber": "",
+     "postalCode": "5211BP",
+     "city": "S-Hertogenbosch"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-Starbucks_logo_20141126-162059.JPG"
+   },
+   "primaryColor": "00704a",
+   "open": "Yes",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "06:30",
+     "endTime": "19:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "06:30",
+     "endTime": "19:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "06:30",
+     "endTime": "19:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "06:30",
+     "endTime": "20:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "06:30",
+     "endTime": "20:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "08:00",
+     "endTime": "20:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 7,
+     "startTime": "09:00",
+     "endTime": "20:00",
+     "closesNextDay": false
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-Starbucks_Header_20141127-133822.png"
+   },
+   "nextOpeningTime": "Open - tot 19:00 uur"
+  },
+  {
+   "type": "station-retail",
+   "name": "The Döner Company",
+   "stationFacilityType": "FOOD_AND_DRINK",
+   "nearbyMeMarkerIconName": "food-drinks",
+   "categories": [
+    "Eten & Drinken",
+    "station-foodAndDrink"
+   ],
+   "locations": [
+    {
+     "name": "The Döner Company - Stationshal",
+     "stationCode": "HT",
+     "location": {},
+     "open": "No",
+     "description": "Stationshal",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "10:30",
+       "endTime": "22:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "10:30",
+       "endTime": "22:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "10:30",
+       "endTime": "22:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "10:30",
+       "endTime": "22:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "10:30",
+       "endTime": "22:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "10:30",
+       "endTime": "22:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "10:30",
+       "endTime": "22:00",
+       "closesNextDay": false
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "The Döner Company-16",
+      "type": "station-retail"
+     },
+     "nextOpeningTime": "Gesloten - opent 10:30 uur",
+     "sapId": "6000/HT0000/33"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-DnerCompany_logo_20150323-152651.jpg"
+   },
+   "primaryColor": "000000",
+   "open": "No",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "10:30",
+     "endTime": "22:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "10:30",
+     "endTime": "22:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "10:30",
+     "endTime": "22:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "10:30",
+     "endTime": "22:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "10:30",
+     "endTime": "22:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "10:30",
+     "endTime": "22:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 7,
+     "startTime": "10:30",
+     "endTime": "22:00",
+     "closesNextDay": false
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-DnerCompany_Header_20141205-161346.jpg"
+   },
+   "nextOpeningTime": "Gesloten - opent 10:30 uur"
+  },
+  {
+   "type": "station-retail",
+   "name": "Kapsalon Coiffure 1868",
+   "stationFacilityType": "SHOP",
+   "nearbyMeMarkerIconName": "shop",
+   "categories": [
+    "Winkelen",
+    "station-shop"
+   ],
+   "locations": [
+    {
+     "name": "Kapsalon Coiffure 1868 Stationsplein",
+     "stationCode": "HT",
+     "location": {},
+     "open": "Yes",
+     "description": "Kapsalon Coiffure 1868",
+     "openingHours": [
+      {
+       "dayOfWeek": 2,
+       "startTime": "09:30",
+       "endTime": "17:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "09:30",
+       "endTime": "17:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "09:30",
+       "endTime": "20:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "09:30",
+       "endTime": "17:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "09:00",
+       "endTime": "16:00",
+       "closesNextDay": false
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Kapsalon Coiffure 1868-0",
+      "type": "station-retail"
+     },
+     "nextOpeningTime": "Open - tot 17:00 uur",
+     "sapId": "6000/HT0000/20"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-KapsalonCoiffure1868_logo_20190812-145948.jpg"
+   },
+   "primaryColor": "000000",
+   "open": "Yes",
+   "openingHours": [
+    {
+     "dayOfWeek": 2,
+     "startTime": "09:30",
+     "endTime": "17:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "09:30",
+     "endTime": "17:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "09:30",
+     "endTime": "20:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "09:30",
+     "endTime": "17:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "09:00",
+     "endTime": "16:00",
+     "closesNextDay": false
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-KapsalonCoiffure1868_Header_20190415-092802.jpg"
+   },
+   "nextOpeningTime": "Open - tot 17:00 uur"
+  },
+  {
+   "type": "stationfacility",
+   "name": "Kaartautomaat NS",
+   "stationFacilityType": "SERVICE",
+   "nearbyMeMarkerIconName": "tickets",
+   "categories": [
+    "Services",
+    "station-service"
+   ],
+   "locations": [
+    {
+     "name": "Kaartautomaat NS Station 's-Hertogenbosch",
+     "stationCode": "HT",
+     "location": {},
+     "open": "Unknown",
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Kaartautomaat NS-120",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Openingstijden onbekend",
+     "sapId": "//"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-KaartautomaatNS_logo_20230316-165143.png"
+   },
+   "primaryColor": "000000",
+   "open": "Unknown",
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-KaartautomaatNS_Header_20180326-114058.JPG"
+   },
+   "nextOpeningTime": ""
+  },
+  {
+   "type": "stationfacility",
+   "name": "OV-chipkaart palen",
+   "stationFacilityType": "SERVICE",
+   "nearbyMeMarkerIconName": "info",
+   "categories": [
+    "Services",
+    "station-service"
+   ],
+   "locations": [
+    {
+     "name": "OV-chipkaart palen Station 's-Hertogenbosch",
+     "stationCode": "HT",
+     "location": {},
+     "open": "Unknown",
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "OV-chipkaart palen-84",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Openingstijden onbekend",
+     "sapId": "//"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-OVchipkaartpalen_logo_20230316-170854.png"
+   },
+   "primaryColor": "000000",
+   "open": "Unknown",
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-OVchipkaartpalen_Header_20180611-133255.JPG"
+   },
+   "nextOpeningTime": ""
+  },
+  {
+   "type": "stationfacility",
+   "name": "Service- en alarmzuil",
+   "stationFacilityType": "SERVICE",
+   "nearbyMeMarkerIconName": "info",
+   "categories": [
+    "Services",
+    "station-service"
+   ],
+   "locations": [
+    {
+     "name": "Service- en alarmzuil Station 's-Hertogenbosch",
+     "stationCode": "HT",
+     "location": {},
+     "open": "Unknown",
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Service- en alarmzuil-125",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Openingstijden onbekend",
+     "sapId": "//"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Serviceenalarmzuil_logo_20230316-171812.png"
+   },
+   "primaryColor": "000000",
+   "open": "Unknown",
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Serviceenalarmzuil_Header_20180411-135215.JPG"
+   },
+   "nextOpeningTime": ""
+  },
+  {
+   "type": "stationfacility",
+   "name": "Reisassistentie NS",
+   "stationFacilityType": "SERVICE",
+   "nearbyMeMarkerIconName": "info",
+   "categories": [
+    "Services",
+    "Station-assistance",
+    "station-service"
+   ],
+   "locations": [
+    {
+     "name": "Perron",
+     "stationCode": "HT",
+     "location": {},
+     "open": "Unknown",
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Reisassistentie NS-62",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Openingstijden onbekend",
+     "sapId": "//"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-ReisassistentieNS_logo_20230315-175546.png"
+   },
+   "primaryColor": "000000",
+   "open": "Unknown",
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-ReisassistentieNS_Header_20240813-134009.png"
+   },
+   "nextOpeningTime": ""
+  },
+  {
+   "type": "stationfacility",
+   "name": "Watertappunt",
+   "stationFacilityType": "SERVICE",
+   "nearbyMeMarkerIconName": "water-tap",
+   "categories": [
+    "Services",
+    "station-service",
+    "stationfacility",
+    "station-service"
+   ],
+   "locations": [
+    {
+     "distance": 126.96939439809016,
+     "name": "Watertappunt voorplein",
+     "stationCode": "HT",
+     "lat": 51.690111,
+     "lng": 5.295382,
+     "open": "Unknown",
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Watertappunt-21",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Openingstijden onbekend",
+     "sapId": "3000/HT0000/"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Watertappunt_logo_20181128-143422.JPG"
+   },
+   "primaryColor": "000000",
+   "open": "Unknown",
+   "stationBound": true,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Watertappunt_Header_20181122-141840.jpg"
+   },
+   "nextOpeningTime": ""
+  },
+  {
+   "type": "station-retail",
+   "name": "Een Bosch van Ruud",
+   "stationFacilityType": "SHOP",
+   "nearbyMeMarkerIconName": "shop",
+   "categories": [
+    "Winkelen",
+    "station-shop"
+   ],
+   "locations": [
+    {
+     "name": "Een Bosc'h van Ruud ",
+     "stationCode": "HT",
+     "location": {},
+     "open": "Yes",
+     "description": "Station Den Bosch",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "16:00",
+       "endTime": "19:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "09:30",
+       "endTime": "19:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "09:30",
+       "endTime": "19:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "09:30",
+       "endTime": "19:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "09:30",
+       "endTime": "19:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "09:30",
+       "endTime": "18:00",
+       "closesNextDay": false
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Een Bosch van Ruud-0",
+      "type": "station-retail"
+     },
+     "nextOpeningTime": "Open - tot 19:30 uur",
+     "sapId": "6000/HT0000/109"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-EenBoschvanRuud_logo_20190902-111112.JPG"
+   },
+   "primaryColor": "000000",
+   "open": "Yes",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "16:00",
+     "endTime": "19:30",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "09:30",
+     "endTime": "19:30",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "09:30",
+     "endTime": "19:30",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "09:30",
+     "endTime": "19:30",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "09:30",
+     "endTime": "19:30",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "09:30",
+     "endTime": "18:00",
+     "closesNextDay": false
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/station-retail/resource/img-2.0-EenBoschvanRuud_Header_20190902-111101.JPG"
+   },
+   "nextOpeningTime": "Open - tot 19:30 uur"
+  },
+  {
+   "type": "stationfacility",
+   "name": "AED",
+   "stationFacilityType": "SERVICE",
+   "nearbyMeMarkerIconName": "aed",
+   "categories": [
+    "Services",
+    "station-service",
+    "stationfacility",
+    "station-service"
+   ],
+   "locations": [
+    {
+     "name": "AED",
+     "stationCode": "HT",
+     "open": "Yes",
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "AED-299",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Open - tot 23:59 uur",
+     "sapId": "//"
+    }
+   ],
+   "primaryColor": "000000",
+   "open": "Yes",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "00:00",
+     "endTime": "23:59",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "00:00",
+     "endTime": "23:59",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "00:00",
+     "endTime": "23:59",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "00:00",
+     "endTime": "23:59",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "00:00",
+     "endTime": "23:59",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "00:00",
+     "endTime": "23:59",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 7,
+     "startTime": "00:00",
+     "endTime": "23:59",
+     "closesNextDay": false
+    }
+   ],
+   "stationBound": true,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-AED_Header_20220317-103455.png"
+   },
+   "nextOpeningTime": ""
+  },
+  {
+   "type": "stationfacility",
+   "name": "Aanwezigheid Servicemedewerkers NS",
+   "stationFacilityType": "SERVICE",
+   "nearbyMeMarkerIconName": "info",
+   "categories": [
+    "Services",
+    "station-service"
+   ],
+   "locations": [
+    {
+     "name": "Aanwezigheid Servicemedewerkers NS",
+     "stationCode": "HT",
+     "location": {},
+     "open": "Yes",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "07:00",
+       "endTime": "21:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "07:00",
+       "endTime": "21:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "07:00",
+       "endTime": "21:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "07:00",
+       "endTime": "21:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "07:00",
+       "endTime": "21:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "09:00",
+       "endTime": "17:00",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "09:00",
+       "endTime": "17:00",
+       "closesNextDay": false
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Aanwezigheid Servicemedewerkers NS-0",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Open - tot 21:00 uur",
+     "sapId": "//"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-AanwezigheidServicemedewerkersNS_logo_20221123-154021.png"
+   },
+   "primaryColor": "000000",
+   "open": "Yes",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "07:00",
+     "endTime": "21:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "07:00",
+     "endTime": "21:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "07:00",
+     "endTime": "21:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "07:00",
+     "endTime": "21:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "07:00",
+     "endTime": "21:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 7,
+     "startTime": "09:00",
+     "endTime": "17:00",
+     "closesNextDay": false
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-AanwezigheidServicemedewerkersNS_Header_20230315-193256.jpg"
+   },
+   "nextOpeningTime": "Open - tot 21:00 uur"
+  },
+  {
+   "type": "stationfacility",
+   "name": "Waka Surinaams",
+   "stationFacilityType": "SERVICE",
+   "nearbyMeMarkerIconName": "info",
+   "locations": [
+    {
+     "name": "Waka Surinaams",
+     "stationCode": "HT",
+     "location": {},
+     "open": "Unknown",
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Waka Surinaams-0",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Openingstijden onbekend",
+     "sapId": "//"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-WakaSurinaams_logo_20250417-113503.JPG"
+   },
+   "primaryColor": "000000",
+   "open": "Unknown",
+   "stationBound": false,
+   "nextOpeningTime": ""
+  },
+  {
+   "type": "stationfacility",
+   "name": "Gevonden voorwerpen ophalen",
+   "stationFacilityType": "SERVICE",
+   "nearbyMeMarkerIconName": "info",
+   "categories": [
+    "Services",
+    "station-service"
+   ],
+   "locations": [
+    {
+     "name": "Gevonden voorwerpen ophalen 's Hertogenbosch",
+     "stationCode": "HT",
+     "location": {},
+     "open": "Yes",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "07:00",
+       "endTime": "20:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "07:00",
+       "endTime": "20:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "07:00",
+       "endTime": "20:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "07:00",
+       "endTime": "20:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "07:00",
+       "endTime": "20:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "09:00",
+       "endTime": "16:30",
+       "closesNextDay": false
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "09:00",
+       "endTime": "16:30",
+       "closesNextDay": false
+      }
+     ],
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Gevonden voorwerpen ophalen-21",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Open - tot 20:30 uur",
+     "sapId": "//"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Gevondenvoorwerpenophalen_logo_20250624-085739.jpg"
+   },
+   "primaryColor": "000000",
+   "open": "Yes",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "07:00",
+     "endTime": "20:30",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "07:00",
+     "endTime": "20:30",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "07:00",
+     "endTime": "20:30",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "07:00",
+     "endTime": "20:30",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "07:00",
+     "endTime": "20:30",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "09:00",
+     "endTime": "16:30",
+     "closesNextDay": false
+    },
+    {
+     "dayOfWeek": 7,
+     "startTime": "09:00",
+     "endTime": "16:30",
+     "closesNextDay": false
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-Ophalengevondenvoorwerpen_Header_20250617-112837.jpeg"
+   },
+   "nextOpeningTime": "Open - tot 20:30 uur"
+  },
+  {
+   "type": "stationfacility",
+   "name": "OV-fiets",
+   "stationFacilityType": "SERVICE",
+   "nearbyMeMarkerIconName": "bike",
+   "categories": [
+    "Services",
+    "station-service",
+    "Services",
+    "stationfacility",
+    "servicerich",
+    "station-service"
+   ],
+   "locations": [
+    {
+     "distance": 116.85367829040206,
+     "name": "HT - OV-fiets - s-Hertogenbosch",
+     "stationCode": "HT",
+     "lat": 51.690526,
+     "lng": 5.295283,
+     "open": "Yes",
+     "description": "s-Hertogenbosch",
+     "openingHours": [
+      {
+       "dayOfWeek": 1,
+       "startTime": "05:10",
+       "endTime": "01:20",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 2,
+       "startTime": "05:10",
+       "endTime": "01:20",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 3,
+       "startTime": "05:10",
+       "endTime": "01:20",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 4,
+       "startTime": "05:10",
+       "endTime": "01:20",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 5,
+       "startTime": "05:10",
+       "endTime": "01:55",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 6,
+       "startTime": "05:45",
+       "endTime": "01:55",
+       "closesNextDay": true
+      },
+      {
+       "dayOfWeek": 7,
+       "startTime": "06:45",
+       "endTime": "01:20",
+       "closesNextDay": true
+      }
+     ],
+     "extra": {
+      "serviceType": "Bemenst",
+      "rentalBikes": "146",
+      "locationCode": "ht001",
+      "type": "OV_FIETS"
+     },
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "Bemenst OV-fiets uitgiftepunt-ht001",
+      "type": "stationfacility"
+     },
+     "nextOpeningTime": "Open - tot 01:20 uur",
+     "street": "Stationsplein",
+     "houseNumber": "77",
+     "postalCode": "5211 BJ",
+     "city": "'s-Hertogenbosch"
+    }
+   ],
+   "listLogoImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-OVfiets_logo_20151211-111333.jpg"
+   },
+   "primaryColor": "000066",
+   "open": "Yes",
+   "openingHours": [
+    {
+     "dayOfWeek": 1,
+     "startTime": "05:10",
+     "endTime": "01:20",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 2,
+     "startTime": "05:10",
+     "endTime": "01:20",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 3,
+     "startTime": "05:10",
+     "endTime": "01:20",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 4,
+     "startTime": "05:10",
+     "endTime": "01:20",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 5,
+     "startTime": "05:10",
+     "endTime": "01:55",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 6,
+     "startTime": "05:45",
+     "endTime": "01:55",
+     "closesNextDay": true
+    },
+    {
+     "dayOfWeek": 7,
+     "startTime": "06:45",
+     "endTime": "01:20",
+     "closesNextDay": true
+    }
+   ],
+   "stationBound": false,
+   "headerImage": {
+    "uri": "https://places.ns-mlab.nl/api/v2/places/stationfacility/resource/img-2.0-ZelfserviceOVfietsuitgiftepunt_Header_20240327-154654.jpg"
+   },
+   "nextOpeningTime": "Open - tot 01:20 uur"
+  },
+  {
+   "type": "address",
+   "name": "Address",
+   "nearbyMeMarkerIconName": "info",
+   "locations": [
+    {
+     "name": "Stationspasserelle 8b, 5211AZ, 's-Hertogenbosch",
+     "lat": 51.69052803,
+     "lng": 5.29369475,
+     "open": "Unknown",
+     "extra": {},
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "AIoJb50B73EKgq4lkyyF",
+      "type": "address"
+     },
+     "nextOpeningTime": "Openingstijden onbekend",
+     "street": "Stationspasserelle",
+     "houseNumber": "8b",
+     "postalCode": "5211AZ",
+     "city": "'s-Hertogenbosch"
+    }
+   ],
+   "open": "Unknown",
+   "stationBound": false,
+   "nextOpeningTime": ""
+  },
+  {
+   "type": "station-taxi",
+   "name": "Stations Taxi",
+   "nearbyMeMarkerIconName": "ns-zone-taxi",
+   "categories": [
+    "Services",
+    "stationfacility",
+    "servicerich"
+   ],
+   "locations": [
+    {
+     "distance": 9.001800284370514,
+     "name": "'s-Hertogenbosch",
+     "lat": 51.69048,
+     "lng": 5.29362,
+     "open": "Unknown",
+     "extra": {
+      "stationCode": "HT"
+     },
+     "sites": [],
+     "nearbyMeLocationId": {
+      "value": "HT",
+      "type": "station-taxi"
+     },
+     "nextOpeningTime": "Openingstijden onbekend",
+     "street": "Stationsplein",
+     "houseNumber": "147",
+     "postalCode": "5211 BP",
+     "city": "Den Bosch"
+    }
+   ],
+   "open": "Unknown",
+   "stationBound": false,
+   "nextOpeningTime": ""
+  }
+ ],
+ "meta": {}
+}

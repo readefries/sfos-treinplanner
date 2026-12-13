@@ -1,0 +1,610 @@
+{
+    "payload": {
+        "source": "DVS",
+        "departures": [
+            {
+                "direction": "Breukelen",
+                "name": "NS  7374",
+                "plannedDateTime": "2026-11-30T21:49:00+0100",
+                "plannedTimeZoneOffset": 60,
+                "actualDateTime": "2026-11-30T21:49:00+0100",
+                "actualTimeZoneOffset": 60,
+                "plannedTrack": "14",
+                "actualTrack": "14",
+                "product": {
+                    "number": "7374",
+                    "categoryCode": "SPR",
+                    "shortCategoryName": "NS Sprinter",
+                    "longCategoryName": "Sprinter",
+                    "operatorName": "NS",
+                    "operatorCode": "NS",
+                    "type": "TRAIN"
+                },
+                "trainCategory": "SPR",
+                "cancelled": false,
+                "routeStations": [
+                    {
+                        "uicCode": "8400613",
+                        "mediumName": "Zuilen"
+                    },
+                    {
+                        "uicCode": "8400419",
+                        "mediumName": "Maarssen"
+                    }
+                ],
+                "messages": [],
+                "departureStatus": "ON_STATION"
+            },
+            {
+                "direction": "'s-Hertogenbosch",
+                "name": "NS  6081",
+                "plannedDateTime": "2026-11-30T21:50:00+0100",
+                "plannedTimeZoneOffset": 60,
+                "actualDateTime": "2026-11-30T21:50:00+0100",
+                "actualTimeZoneOffset": 60,
+                "plannedTrack": "21",
+                "actualTrack": "21",
+                "product": {
+                    "number": "6081",
+                    "categoryCode": "SPR",
+                    "shortCategoryName": "NS Sprinter",
+                    "longCategoryName": "Sprinter",
+                    "operatorName": "NS",
+                    "operatorCode": "NS",
+                    "type": "TRAIN"
+                },
+                "trainCategory": "SPR",
+                "cancelled": false,
+                "routeStations": [
+                    {
+                        "uicCode": "8400606",
+                        "mediumName": "Vaartsche Rijn"
+                    },
+                    {
+                        "uicCode": "8400623",
+                        "mediumName": "Lunetten"
+                    },
+                    {
+                        "uicCode": "8400340",
+                        "mediumName": "Houten"
+                    },
+                    {
+                        "uicCode": "8400244",
+                        "mediumName": "Geldermalsen"
+                    }
+                ],
+                "messages": [
+                    {
+                        "message": "21:54 IC Venlo spoor 18 eerder in 's-Hertogenbosch",
+                        "style": "INFO"
+                    }
+                ],
+                "departureStatus": "ON_STATION"
+            },
+            {
+                "direction": "Zwolle",
+                "name": "NS  5679",
+                "plannedDateTime": "2026-11-30T21:50:00+0100",
+                "plannedTimeZoneOffset": 60,
+                "actualDateTime": "2026-11-30T21:50:00+0100",
+                "actualTimeZoneOffset": 60,
+                "plannedTrack": "4",
+                "actualTrack": "4",
+                "product": {
+                    "number": "5679",
+                    "categoryCode": "SPR",
+                    "shortCategoryName": "NS Sprinter",
+                    "longCategoryName": "Sprinter",
+                    "operatorName": "NS",
+                    "operatorCode": "NS",
+                    "type": "TRAIN"
+                },
+                "trainCategory": "SPR",
+                "cancelled": false,
+                "routeStations": [
+                    {
+                        "uicCode": "8400620",
+                        "mediumName": "Overvecht"
+                    },
+                    {
+                        "uicCode": "8400179",
+                        "mediumName": "Den Dolder"
+                    },
+                    {
+                        "uicCode": "8400055",
+                        "mediumName": "Amersfoort C."
+                    },
+                    {
+                        "uicCode": "8400294",
+                        "mediumName": "Harderwijk"
+                    }
+                ],
+                "messages": [],
+                "departureStatus": "ON_STATION"
+            },
+            {
+                "direction": "Groningen",
+                "name": "NS   579",
+                "plannedDateTime": "2026-11-30T21:51:00+0100",
+                "plannedTimeZoneOffset": 60,
+                "actualDateTime": "2026-11-30T21:51:00+0100",
+                "actualTimeZoneOffset": 60,
+                "plannedTrack": "12",
+                "actualTrack": "12",
+                "product": {
+                    "number": "579",
+                    "categoryCode": "IC",
+                    "shortCategoryName": "NS Intercity",
+                    "longCategoryName": "Intercity",
+                    "operatorName": "NS",
+                    "operatorCode": "NS",
+                    "type": "TRAIN"
+                },
+                "trainCategory": "IC",
+                "cancelled": false,
+                "routeStations": [
+                    {
+                        "uicCode": "8400055",
+                        "mediumName": "Amersfoort C."
+                    },
+                    {
+                        "uicCode": "8400747",
+                        "mediumName": "Zwolle"
+                    },
+                    {
+                        "uicCode": "8400073",
+                        "mediumName": "Assen"
+                    }
+                ],
+                "messages": [],
+                "departureStatus": "ON_STATION"
+            },
+            {
+                "direction": "Almere Centrum",
+                "name": "NS  4978",
+                "plannedDateTime": "2026-11-30T21:54:00+0100",
+                "plannedTimeZoneOffset": 60,
+                "actualDateTime": "2026-11-30T21:54:00+0100",
+                "actualTimeZoneOffset": 60,
+                "plannedTrack": "1",
+                "actualTrack": "1",
+                "product": {
+                    "number": "4978",
+                    "categoryCode": "SPR",
+                    "shortCategoryName": "NS Sprinter",
+                    "longCategoryName": "Sprinter",
+                    "operatorName": "NS",
+                    "operatorCode": "NS",
+                    "type": "TRAIN"
+                },
+                "trainCategory": "SPR",
+                "cancelled": false,
+                "routeStations": [
+                    {
+                        "uicCode": "8400620",
+                        "mediumName": "Overvecht"
+                    },
+                    {
+                        "uicCode": "8400327",
+                        "mediumName": "Holl. Rading"
+                    },
+                    {
+                        "uicCode": "8400322",
+                        "mediumName": "Hilversum"
+                    },
+                    {
+                        "uicCode": "8400452",
+                        "mediumName": "Naarden-Bussum"
+                    }
+                ],
+                "messages": [
+                    {
+                        "message": "Stopt niet in Media Park, Bussum Zuid",
+                        "style": "INFO"
+                    }
+                ],
+                "departureStatus": "UNKNOWN"
+            },
+            {
+                "direction": "Nijmegen",
+                "name": "NS  3079",
+                "plannedDateTime": "2026-11-30T21:54:00+0100",
+                "plannedTimeZoneOffset": 60,
+                "actualDateTime": "2026-11-30T21:54:00+0100",
+                "actualTimeZoneOffset": 60,
+                "plannedTrack": "19",
+                "actualTrack": "19",
+                "product": {
+                    "number": "3079",
+                    "categoryCode": "IC",
+                    "shortCategoryName": "NS Intercity",
+                    "longCategoryName": "Intercity",
+                    "operatorName": "NS",
+                    "operatorCode": "NS",
+                    "type": "TRAIN"
+                },
+                "trainCategory": "IC",
+                "cancelled": false,
+                "routeStations": [
+                    {
+                        "uicCode": "8400182",
+                        "mediumName": "Driebergen-Zeist"
+                    },
+                    {
+                        "uicCode": "8400637",
+                        "mediumName": "De Klomp"
+                    },
+                    {
+                        "uicCode": "8400200",
+                        "mediumName": "Ede-Wageningen"
+                    },
+                    {
+                        "uicCode": "8400071",
+                        "mediumName": "Arnhem C."
+                    }
+                ],
+                "messages": [],
+                "departureStatus": "UNKNOWN"
+            },
+            {
+                "direction": "Venlo",
+                "name": "NS  3579",
+                "plannedDateTime": "2026-11-30T21:54:00+0100",
+                "plannedTimeZoneOffset": 60,
+                "actualDateTime": "2026-11-30T22:03:47+0100",
+                "actualTimeZoneOffset": 60,
+                "plannedTrack": "18",
+                "actualTrack": "18",
+                "product": {
+                    "number": "3579",
+                    "categoryCode": "IC",
+                    "shortCategoryName": "NS Intercity",
+                    "longCategoryName": "Intercity",
+                    "operatorName": "NS",
+                    "operatorCode": "NS",
+                    "type": "TRAIN"
+                },
+                "trainCategory": "IC",
+                "cancelled": false,
+                "routeStations": [
+                    {
+                        "uicCode": "8400319",
+                        "mediumName": "'s-Hertogenbosch"
+                    },
+                    {
+                        "uicCode": "8400206",
+                        "mediumName": "Eindhoven C."
+                    },
+                    {
+                        "uicCode": "8400313",
+                        "mediumName": "Helmond"
+                    },
+                    {
+                        "uicCode": "8400172",
+                        "mediumName": "Deurne"
+                    }
+                ],
+                "messages": [],
+                "departureStatus": "UNKNOWN"
+            },
+            {
+                "direction": "Bodegraven",
+                "name": "NS  6778",
+                "plannedDateTime": "2026-11-30T21:56:00+0100",
+                "plannedTimeZoneOffset": 60,
+                "actualDateTime": "2026-11-30T21:56:00+0100",
+                "actualTimeZoneOffset": 60,
+                "plannedTrack": "20",
+                "actualTrack": "20",
+                "product": {
+                    "number": "6778",
+                    "categoryCode": "SPR",
+                    "shortCategoryName": "NS Sprinter",
+                    "longCategoryName": "Sprinter",
+                    "operatorName": "NS",
+                    "operatorCode": "NS",
+                    "type": "TRAIN"
+                },
+                "trainCategory": "SPR",
+                "cancelled": false,
+                "routeStations": [
+                    {
+                        "uicCode": "8400702",
+                        "mediumName": "Woerden"
+                    }
+                ],
+                "messages": [
+                    {
+                        "message": "Stopt niet in Leidsche Rijn, Terwijde, Vleuten",
+                        "style": "INFO"
+                    }
+                ],
+                "departureStatus": "UNKNOWN"
+            },
+            {
+                "direction": "Rotterdam Centraal",
+                "name": "NS  2876",
+                "plannedDateTime": "2026-11-30T22:03:00+0100",
+                "plannedTimeZoneOffset": 60,
+                "actualDateTime": "2026-11-30T22:03:00+0100",
+                "actualTimeZoneOffset": 60,
+                "plannedTrack": "9",
+                "actualTrack": "9",
+                "product": {
+                    "number": "2876",
+                    "categoryCode": "IC",
+                    "shortCategoryName": "NS Intercity",
+                    "longCategoryName": "Intercity",
+                    "operatorName": "NS",
+                    "operatorCode": "NS",
+                    "type": "TRAIN"
+                },
+                "trainCategory": "IC",
+                "cancelled": false,
+                "routeStations": [
+                    {
+                        "uicCode": "8400258",
+                        "mediumName": "Gouda"
+                    },
+                    {
+                        "uicCode": "8400507",
+                        "mediumName": "Alexander"
+                    }
+                ],
+                "messages": [],
+                "departureStatus": "UNKNOWN"
+            },
+            {
+                "direction": "Tiel",
+                "name": "NS  6781",
+                "plannedDateTime": "2026-11-30T22:05:00+0100",
+                "plannedTimeZoneOffset": 60,
+                "actualDateTime": "2026-11-30T22:05:00+0100",
+                "actualTimeZoneOffset": 60,
+                "plannedTrack": "21",
+                "actualTrack": "21",
+                "product": {
+                    "number": "6781",
+                    "categoryCode": "SPR",
+                    "shortCategoryName": "NS Sprinter",
+                    "longCategoryName": "Sprinter",
+                    "operatorName": "NS",
+                    "operatorCode": "NS",
+                    "type": "TRAIN"
+                },
+                "trainCategory": "SPR",
+                "cancelled": false,
+                "routeStations": [
+                    {
+                        "uicCode": "8400606",
+                        "mediumName": "Vaartsche Rijn"
+                    },
+                    {
+                        "uicCode": "8400623",
+                        "mediumName": "Lunetten"
+                    },
+                    {
+                        "uicCode": "8400340",
+                        "mediumName": "Houten"
+                    },
+                    {
+                        "uicCode": "8400244",
+                        "mediumName": "Geldermalsen"
+                    }
+                ],
+                "messages": [],
+                "departureStatus": "UNKNOWN"
+            },
+            {
+                "direction": "Baarn",
+                "name": "NS  5581",
+                "plannedDateTime": "2026-11-30T22:07:00+0100",
+                "plannedTimeZoneOffset": 60,
+                "actualDateTime": "2026-11-30T22:07:00+0100",
+                "actualTimeZoneOffset": 60,
+                "plannedTrack": "3",
+                "actualTrack": "3",
+                "product": {
+                    "number": "5581",
+                    "categoryCode": "SPR",
+                    "shortCategoryName": "NS Sprinter",
+                    "longCategoryName": "Sprinter",
+                    "operatorName": "NS",
+                    "operatorCode": "NS",
+                    "type": "TRAIN"
+                },
+                "trainCategory": "SPR",
+                "cancelled": false,
+                "routeStations": [
+                    {
+                        "uicCode": "8400620",
+                        "mediumName": "Overvecht"
+                    },
+                    {
+                        "uicCode": "8400114",
+                        "mediumName": "Bilthoven"
+                    },
+                    {
+                        "uicCode": "8400179",
+                        "mediumName": "Den Dolder"
+                    },
+                    {
+                        "uicCode": "8400567",
+                        "mediumName": "Soest"
+                    }
+                ],
+                "messages": [],
+                "departureStatus": "UNKNOWN"
+            },
+            {
+                "direction": "Enschede",
+                "name": "NS  1781",
+                "plannedDateTime": "2026-11-30T22:07:00+0100",
+                "plannedTimeZoneOffset": 60,
+                "actualDateTime": "2026-11-30T22:07:00+0100",
+                "actualTimeZoneOffset": 60,
+                "plannedTrack": "12",
+                "actualTrack": "12",
+                "product": {
+                    "number": "1781",
+                    "categoryCode": "IC",
+                    "shortCategoryName": "NS Intercity",
+                    "longCategoryName": "Intercity",
+                    "operatorName": "NS",
+                    "operatorCode": "NS",
+                    "type": "TRAIN"
+                },
+                "trainCategory": "IC",
+                "cancelled": false,
+                "routeStations": [
+                    {
+                        "uicCode": "8400055",
+                        "mediumName": "Amersfoort C."
+                    },
+                    {
+                        "uicCode": "8400066",
+                        "mediumName": "Apeldoorn"
+                    },
+                    {
+                        "uicCode": "8400173",
+                        "mediumName": "Deventer"
+                    },
+                    {
+                        "uicCode": "8400051",
+                        "mediumName": "Almelo"
+                    }
+                ],
+                "messages": [],
+                "departureStatus": "UNKNOWN"
+            },
+            {
+                "direction": "Maastricht",
+                "name": "NS  2981",
+                "plannedDateTime": "2026-11-30T22:09:00+0100",
+                "plannedTimeZoneOffset": 60,
+                "actualDateTime": "2026-11-30T22:09:00+0100",
+                "actualTimeZoneOffset": 60,
+                "plannedTrack": "15",
+                "actualTrack": "15",
+                "product": {
+                    "number": "2981",
+                    "categoryCode": "IC",
+                    "shortCategoryName": "NS Intercity",
+                    "longCategoryName": "Intercity",
+                    "operatorName": "NS",
+                    "operatorCode": "NS",
+                    "type": "TRAIN"
+                },
+                "trainCategory": "IC",
+                "cancelled": false,
+                "routeStations": [
+                    {
+                        "uicCode": "8400319",
+                        "mediumName": "'s-Hertogenbosch"
+                    },
+                    {
+                        "uicCode": "8400206",
+                        "mediumName": "Eindhoven C."
+                    },
+                    {
+                        "uicCode": "8400684",
+                        "mediumName": "Weert"
+                    },
+                    {
+                        "uicCode": "8400523",
+                        "mediumName": "Roermond"
+                    }
+                ],
+                "messages": [],
+                "departureStatus": "UNKNOWN"
+            },
+            {
+                "direction": "Rotterdam Centraal",
+                "recognizableDestination": {
+                    "code": "SHL",
+                    "name": "Schiphol Airport ✈"
+                },
+                "name": "NS  3578",
+                "plannedDateTime": "2026-11-30T22:12:00+0100",
+                "plannedTimeZoneOffset": 60,
+                "actualDateTime": "2026-11-30T22:12:00+0100",
+                "actualTimeZoneOffset": 60,
+                "plannedTrack": "7",
+                "actualTrack": "7",
+                "product": {
+                    "number": "3578",
+                    "categoryCode": "IC",
+                    "shortCategoryName": "NS Intercity",
+                    "longCategoryName": "Intercity",
+                    "operatorName": "NS",
+                    "operatorCode": "NS",
+                    "type": "TRAIN"
+                },
+                "trainCategory": "IC",
+                "cancelled": false,
+                "routeStations": [
+                    {
+                        "uicCode": "8400061",
+                        "mediumName": "Amsterdam Zuid"
+                    },
+                    {
+                        "uicCode": "8400561",
+                        "mediumName": "Schiphol Airport"
+                    },
+                    {
+                        "uicCode": "8400390",
+                        "mediumName": "Leiden C."
+                    },
+                    {
+                        "uicCode": "8400280",
+                        "mediumName": "Den Haag HS"
+                    }
+                ],
+                "messages": [
+                    {
+                        "message": "22:33 IC Rotterdam C. spoor 9 eerder in Rotterdam C.",
+                        "style": "INFO"
+                    }
+                ],
+                "departureStatus": "UNKNOWN"
+            },
+            {
+                "direction": "Den Haag Centraal",
+                "name": "NS   576",
+                "plannedDateTime": "2026-11-30T22:13:00+0100",
+                "plannedTimeZoneOffset": 60,
+                "actualDateTime": "2026-11-30T22:13:00+0100",
+                "actualTimeZoneOffset": 60,
+                "plannedTrack": "8",
+                "actualTrack": "8",
+                "product": {
+                    "number": "576",
+                    "categoryCode": "IC",
+                    "shortCategoryName": "NS Intercity",
+                    "longCategoryName": "Intercity",
+                    "operatorName": "NS",
+                    "operatorCode": "NS",
+                    "type": "TRAIN"
+                },
+                "trainCategory": "IC",
+                "cancelled": false,
+                "routeStations": [
+                    {
+                        "uicCode": "8400258",
+                        "mediumName": "Gouda"
+                    }
+                ],
+                "messages": [],
+                "departureStatus": "UNKNOWN"
+            }
+        ]
+    },
+    "links": {
+        "disruptions": {
+            "uri": "/disruptions/v3/station/UT"
+        }
+    },
+    "meta": {
+        "numberOfDisruptions": 3
+    }
+}

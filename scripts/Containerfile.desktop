@@ -1,0 +1,8 @@
+# Desktop image for the fast build/test loop of core/ and tests/.
+# Qt here is newer than the 5.6 on Sailfish OS; scripts/build.sh confirms 5.6 compatibility.
+FROM docker.io/library/fedora:41
+RUN dnf -y install --setopt=install_weak_deps=False \
+        gcc-c++ make qt5-qtbase-devel \
+    && dnf clean all
+ENV PATH=/usr/lib64/qt5/bin:$PATH
+WORKDIR /src
