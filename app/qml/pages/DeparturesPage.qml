@@ -110,6 +110,8 @@ Page {
                         var t = model.categoryName !== "" ? model.categoryName : model.category
                         if (model.trainName !== "" && model.trainName !== t)
                             t += (t !== "" ? " · " : "") + model.trainName
+                        if (model.lineNumber !== "")
+                            t = model.lineNumber + (t !== "" ? " · " : "") + t
                         return t
                     }
                 }

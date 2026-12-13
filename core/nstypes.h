@@ -54,6 +54,7 @@ struct Departure
 {
     QString direction;
     QString trainName;
+    QString lineNumber;         // 2027 line code, e.g. "IC36" or "S66"
     QString category;
     QString categoryName;
     QString operatorName;
@@ -74,6 +75,7 @@ struct Departure
 struct Leg
 {
     QString name;
+    QString lineNumber;         // 2027 line code, e.g. "IC36" or "S66"
     QString direction;
     QString category;
     QString categoryName;

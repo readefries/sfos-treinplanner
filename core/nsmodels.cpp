@@ -310,6 +310,7 @@ QVariant DepartureModel::data(const QModelIndex &index, int role) const
     switch (role) {
     case DirectionRole: return d.direction;
     case TrainNameRole: return d.trainName;
+    case LineNumberRole: return d.lineNumber;
     case CategoryRole: return d.category;
     case CategoryNameRole: return d.categoryName;
     case PlannedTimeRole: return d.planned;
@@ -330,6 +331,7 @@ QHash<int, QByteArray> DepartureModel::roleNames() const
     QHash<int, QByteArray> roles;
     roles[DirectionRole] = "direction";
     roles[TrainNameRole] = "trainName";
+    roles[LineNumberRole] = "lineNumber";
     roles[CategoryRole] = "category";
     roles[CategoryNameRole] = "categoryName";
     roles[PlannedTimeRole] = "plannedTime";
@@ -405,7 +407,8 @@ QVariant TripModel::data(const QModelIndex &index, int role) const
         for (int i = 0; i < t.legs.size(); ++i) {
             const Leg &l = t.legs.at(i);
             if (l.travelType == QLatin1String("PUBLIC_TRANSIT"))
-                products << (l.category.isEmpty() ? l.name : l.category);
+                products << (!l.lineNumber.isEmpty() ? l.lineNumber
+                              : !l.category.isEmpty() ? l.category : l.name);
         }
         return products.join(QStringLiteral(" › "));
     }
@@ -502,6 +505,7 @@ QVariantMap TripModel::legToMap(const Leg &l)
 {
     QVariantMap m;
     m.insert(QStringLiteral("name"), l.name);
+    m.insert(QStringLiteral("lineNumber"), l.lineNumber);
     m.insert(QStringLiteral("direction"), l.direction);
     m.insert(QStringLiteral("category"), l.category);
     m.insert(QStringLiteral("categoryName"), l.categoryName);
@@ -746,6 +750,7 @@ QVariant FavouritesModel::data(const QModelIndex &index, int role) const
             m.insert(QStringLiteral("trackChanged"), d.trackChanged());
             m.insert(QStringLiteral("cancelled"), d.cancelled);
             m.insert(QStringLiteral("category"), d.category);
+            m.insert(QStringLiteral("lineNumber"), d.lineNumber);
             m.insert(QStringLiteral("trainName"), d.trainName);
             list << m;
         }

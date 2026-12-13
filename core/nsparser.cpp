@@ -129,6 +129,7 @@ Departure parseDeparture(const QJsonObject &o)
     d.category = str(product, "categoryCode");
     if (d.category.isEmpty())
         d.category = str(o, "trainCategory");
+    d.lineNumber = str(product, "lineNumber").simplified();
     d.categoryName = str(product, "longCategoryName");
     d.operatorName = str(product, "operatorName");
 
@@ -158,6 +159,7 @@ Leg parseLeg(const QJsonObject &o)
 
     const QJsonObject product = o.value(QLatin1String("product")).toObject();
     l.category = str(product, "categoryCode");
+    l.lineNumber = str(product, "lineNumber").simplified();
     l.categoryName = str(product, "displayName");
     if (l.categoryName.isEmpty())
         l.categoryName = str(product, "longCategoryName");
