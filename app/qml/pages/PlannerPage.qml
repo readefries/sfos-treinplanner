@@ -347,7 +347,7 @@ Page {
                                 anchors.right: depTrack.left
                                 anchors.rightMargin: Theme.paddingMedium
                                 anchors.verticalCenter: parent.verticalCenter
-                                text: (modelData.category ? modelData.category + " " : "") + modelData.direction
+                                text: ((modelData.lineNumber || modelData.category) ? (modelData.lineNumber || modelData.category) + " " : "") + modelData.direction
                                 truncationMode: TruncationMode.Fade
                                 font.pixelSize: Theme.fontSizeSmall
                                 font.strikeout: modelData.cancelled

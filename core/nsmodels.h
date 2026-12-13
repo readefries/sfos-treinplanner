@@ -72,6 +72,7 @@ public:
     enum Roles {
         DirectionRole = Qt::UserRole + 1,
         TrainNameRole,
+        LineNumberRole,
         CategoryRole,
         CategoryNameRole,
         PlannedTimeRole,

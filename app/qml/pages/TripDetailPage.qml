@@ -113,6 +113,8 @@ Page {
                         color: legColumn.subColor
                         text: {
                             var parts = []
+                            if (leg.lineNumber)
+                                parts.push(leg.lineNumber)
                             var name = leg.categoryName || leg.name || ""
                             if (leg.direction)
                                 name += " " + qsTr("to %1").arg(leg.direction)

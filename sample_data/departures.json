@@ -13,6 +13,7 @@
                 "actualTrack": "14",
                 "product": {
                     "number": "7374",
+                    "lineNumber": "S43",
                     "categoryCode": "SPR",
                     "shortCategoryName": "NS Sprinter",
                     "longCategoryName": "Sprinter",
@@ -46,6 +47,7 @@
                 "actualTrack": "21",
                 "product": {
                     "number": "6081",
+                    "lineNumber": "S41",
                     "categoryCode": "SPR",
                     "shortCategoryName": "NS Sprinter",
                     "longCategoryName": "Sprinter",
@@ -92,6 +94,7 @@
                 "actualTrack": "4",
                 "product": {
                     "number": "5679",
+                    "lineNumber": "S61",
                     "categoryCode": "SPR",
                     "shortCategoryName": "NS Sprinter",
                     "longCategoryName": "Sprinter",
@@ -133,6 +136,7 @@
                 "actualTrack": "12",
                 "product": {
                     "number": "579",
+                    "lineNumber": "IC5",
                     "categoryCode": "IC",
                     "shortCategoryName": "NS Intercity",
                     "longCategoryName": "Intercity",
@@ -170,6 +174,7 @@
                 "actualTrack": "1",
                 "product": {
                     "number": "4978",
+                    "lineNumber": "S34",
                     "categoryCode": "SPR",
                     "shortCategoryName": "NS Sprinter",
                     "longCategoryName": "Sprinter",
@@ -216,6 +221,7 @@
                 "actualTrack": "19",
                 "product": {
                     "number": "3079",
+                    "lineNumber": "IC28",
                     "categoryCode": "IC",
                     "shortCategoryName": "NS Intercity",
                     "longCategoryName": "Intercity",
@@ -257,6 +263,7 @@
                 "actualTrack": "18",
                 "product": {
                     "number": "3579",
+                    "lineNumber": "IC32",
                     "categoryCode": "IC",
                     "shortCategoryName": "NS Intercity",
                     "longCategoryName": "Intercity",
@@ -298,6 +305,7 @@
                 "actualTrack": "20",
                 "product": {
                     "number": "6778",
+                    "lineNumber": "S40",
                     "categoryCode": "SPR",
                     "shortCategoryName": "NS Sprinter",
                     "longCategoryName": "Sprinter",
@@ -332,6 +340,7 @@
                 "actualTrack": "9",
                 "product": {
                     "number": "2876",
+                    "lineNumber": "IC30",
                     "categoryCode": "IC",
                     "shortCategoryName": "NS Intercity",
                     "longCategoryName": "Intercity",
@@ -365,6 +374,7 @@
                 "actualTrack": "21",
                 "product": {
                     "number": "6781",
+                    "lineNumber": "S53",
                     "categoryCode": "SPR",
                     "shortCategoryName": "NS Sprinter",
                     "longCategoryName": "Sprinter",
@@ -406,6 +416,7 @@
                 "actualTrack": "3",
                 "product": {
                     "number": "5581",
+                    "lineNumber": "S35",
                     "categoryCode": "SPR",
                     "shortCategoryName": "NS Sprinter",
                     "longCategoryName": "Sprinter",
@@ -447,6 +458,7 @@
                 "actualTrack": "12",
                 "product": {
                     "number": "1781",
+                    "lineNumber": "IC31",
                     "categoryCode": "IC",
                     "shortCategoryName": "NS Intercity",
                     "longCategoryName": "Intercity",
@@ -488,6 +500,7 @@
                 "actualTrack": "15",
                 "product": {
                     "number": "2981",
+                    "lineNumber": "IC32",
                     "categoryCode": "IC",
                     "shortCategoryName": "NS Intercity",
                     "longCategoryName": "Intercity",
@@ -533,6 +546,7 @@
                 "actualTrack": "7",
                 "product": {
                     "number": "3578",
+                    "lineNumber": "IC30",
                     "categoryCode": "IC",
                     "shortCategoryName": "NS Intercity",
                     "longCategoryName": "Intercity",
@@ -579,6 +593,7 @@
                 "actualTrack": "8",
                 "product": {
                     "number": "576",
+                    "lineNumber": "IC6",
                     "categoryCode": "IC",
                     "shortCategoryName": "NS Intercity",
                     "longCategoryName": "Intercity",

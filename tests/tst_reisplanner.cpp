@@ -120,6 +120,7 @@ void TestReisplanner::parseDepartures()
     const Departure &first = departures.first();
     QCOMPARE(first.direction, QStringLiteral("Breukelen"));
     QCOMPARE(first.trainName, QStringLiteral("NS 7374"));
+    QCOMPARE(first.lineNumber, QStringLiteral("S43"));
     QCOMPARE(first.category, QStringLiteral("SPR"));
     QCOMPARE(first.track(), QStringLiteral("14"));
     QCOMPARE(first.delayMinutes(), 0);
@@ -129,6 +130,7 @@ void TestReisplanner::parseDepartures()
     // Venlo leaves at 22:03:47 instead of 21:54: rounded to +10.
     const Departure &venlo = departures.at(6);
     QCOMPARE(venlo.direction, QStringLiteral("Venlo"));
+    QCOMPARE(venlo.lineNumber, QStringLiteral("IC32"));
     QCOMPARE(venlo.delayMinutes(), 10);
     QCOMPARE(departures.at(1).messages.size(), 1);
 }
@@ -152,12 +154,14 @@ void TestReisplanner::parseTrips()
     const Leg &first = trip.legs.at(0);
     QCOMPARE(first.originName, QStringLiteral("Delft"));
     QCOMPARE(first.destinationCode, QStringLiteral("GVC"));
+    QCOMPARE(first.lineNumber, QStringLiteral("IC17"));
     QCOMPARE(first.category, QStringLiteral("IC"));
     QCOMPARE(first.originPlannedTrack, QStringLiteral("1"));
     QVERIFY(first.transferMessage.isEmpty());
 
     const Leg &second = trip.legs.at(1);
     QCOMPARE(second.destinationName, QStringLiteral("Enschede"));
+    QCOMPARE(second.lineNumber, QStringLiteral("IC31"));
     QCOMPARE(second.transferMessage, QStringLiteral("14 min. overstaptijd"));
     QCOMPARE(second.intermediateStops, 7);
 
@@ -328,7 +332,9 @@ void TestReisplanner::tripModelDeduplicatesPages()
     QCOMPARE(model.rowCount(), 5);
     QCOMPARE(model.data(model.index(0), TripModel::DepartureTimeRole).toString(),
              formatTime(result.trips.first().legs.first().originPlanned));
-    QCOMPARE(model.data(model.index(0), TripModel::ProductsRole).toString(), QStringLiteral("IC › IC"));
+    QCOMPARE(model.data(model.index(0), TripModel::ProductsRole).toString(), QStringLiteral("IC17 › IC31"));
+    QCOMPARE(model.get(0).value(QStringLiteral("legs")).toList().first().toMap().value(QStringLiteral("lineNumber")).toString(),
+             QStringLiteral("IC17"));
     QCOMPARE(model.get(0).value(QStringLiteral("legs")).toList().size(), 2);
 }
 
